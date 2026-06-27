@@ -100,14 +100,12 @@ def remover(i):
             
 # Função para Listar Todos os livros.     
 def listar_todos(r):
-    # Foi útilizado IA para auxiliar neste trecho do programa (ChatGPT):
     for i in range(len(r)):
         for j in range(len(r) - 1):
             if r[j].titulo > r[j + 1].titulo:
                 aux = r[j]
                 r[j] = r[j + 1]
                 r[j + 1] = aux
-    # Fim do uso.
     for procurar in r:
         print("Título:", procurar.titulo)
         print("Ano:", procurar.ano)
@@ -176,10 +174,3 @@ while True:
 
     if n ==7:
         devolver(biblioteca)
-
-# Uso de LLM (ChatGPT):
-# Utilizado para auxiliar na implementação da ordenação por título
-# Razão: Dificuldade e desorganização do código.
-# Revisão do atendimento aos requisitos do trabalho.
-# Razão: Garantir que nenhum detalhe passe despercebido.
-# Todas as anotações foram enviadas para seu gmail.
